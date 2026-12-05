@@ -1,36 +1,21 @@
 {
-  "written": 1794339206,
-  "last_alert": 1794339206,
+  "written": 1796440059,
+  "last_alert": 1796440059,
   "services": {
     "portfolio": {
-      "up": true,
-      "code": 200,
-      "since": 1793982056
-    },
-    "trafficmy": {
       "up": false,
-      "code": 410,
-      "since": 1794223223
+      "code": 530,
+      "since": 1796440059
     },
     "sahbukti": {
-      "up": true,
-      "code": 200,
-      "since": 1793298601
+      "up": false,
+      "code": 530,
+      "since": 1796440059
     },
     "ops-console": {
-      "up": true,
-      "code": 401,
-      "since": 1793298601
-    },
-    "fb-hunter": {
       "up": false,
-      "code": 503,
-      "since": 1793477179
-    },
-    "n8n": {
-      "up": false,
-      "code": 502,
-      "since": 1794223223
+      "code": 530,
+      "since": 1796440059
     }
   }
 }
