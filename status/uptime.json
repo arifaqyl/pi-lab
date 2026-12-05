@@ -1,21 +1,21 @@
 {
-  "written": 1796471832,
-  "last_alert": 1796471832,
+  "written": 1796501937,
+  "last_alert": 1796501937,
   "services": {
     "portfolio": {
-      "up": false,
-      "code": 530,
-      "since": 1796440059
+      "up": true,
+      "code": 200,
+      "since": 1796501937
     },
     "sahbukti": {
-      "up": false,
-      "code": 530,
-      "since": 1796440059
+      "up": true,
+      "code": 200,
+      "since": 1796501937
     },
     "ops-console": {
-      "up": false,
-      "code": 530,
-      "since": 1796440059
+      "up": true,
+      "code": 401,
+      "since": 1796501937
     }
   }
 }
